@@ -5,28 +5,28 @@ A few things are needed for developing with this environment:
     - It's small, fast, cross-platform, and toolchain-agnostic.
 - Python 3.
     - Used to detect our compiler and write out the build script for ninja.
+    - The script may unintentionally use some language features may only be available on newer versions of 3.x; if you find that it doesn't run on your relatively new Python version, please file a bug report.
 - A clean copy of the [SourceMod][] compiler.
     - Which version you'll need depends on the project, but assume latest stable if not specified.
-    - An untouched compiler directory ensures build consistency by not polluting it with custom files &mdash; all dependencies should be available in some way from the project repository.
+    - An untouched compiler directory ensures build consistency by not polluting it with custom files &mdash; all non built-in dependencies should be encapsulated in the project repository (either by vendoring or using submodules).
     - You only need the `addons/sourcemod/scripting/` directory.
-    - It doesn't need to be in `%PATH%` / `$PATH`; the script provides `--spcomp-dir`.
+    - The scripting directory doesn't need to be in `%PATH%` / `$PATH`; the script provides `--spcomp-dir`.  This also allows you to quickly switch between compiler / SourceMod versions.
 
 ## Windows (7+?)
 
 1. Install `ninja`.
+    - You can download it from the [ninja releases][] page and install it into your path, provided you know how to.
     - If you're using [Scoop][], use `scoop install ninja`.
-    - You can also download it from the [ninja releases][] page and install it into your path, provided you know how to.
 2. Install Python.
+    - You can download and install it manually from [the official site][Python].
     - With [Scoop][], `scoop install python`.
-    - You can download and install it manually from [the official site][Python].  Scoop is very convenient, though.
 3. Install the [SourceMod][] compiler.
 
-## Ubuntu (64-bit)
+## Ubuntu
 
-1. Install the necessary 32-bit libraries for `spcomp`:  `apt install lib32stdc++6 libc6-i386`
-2. Install `ninja`.
+1. Install `ninja`.
     - `apt install ninja-build` will get you the distro's version, which may be a few versions behind current.  That should be fine enough in most cases.
-    - The [ninja releases][] page has the latest standalone Linux binary.
+    - The [ninja releases][] page has the latest standalone Linux binary, which you can instead put in your path.
 3. Install the [SourceMod][] compiler.
 
 [ninja releases]: https://github.com/ninja-build/ninja/releases
