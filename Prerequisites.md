@@ -1,8 +1,9 @@
 A few things are needed for developing with this environment:
 
 - A familiarity with command line tooling.
+    - You don't need too much, just an understanding of calling programs and changing directories.
 - The ninja build system.
-    - It's small, fast, cross-platform, and toolchain-agnostic.
+    - It's small, fast, cross-platform, and isn't tied to any particular set of tools.
 - Python 3.
     - Used to detect our compiler and write out the build script for ninja.
     - The script may unintentionally use some language features may only be available on newer versions of 3.x; if you find that it doesn't run on your relatively new Python version, please file a bug report.
