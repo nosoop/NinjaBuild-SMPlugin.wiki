@@ -21,14 +21,14 @@ A few things are needed for developing with this environment:
 2. Install Python.
     - You can download and install it manually from [the official site][Python].
     - With [Scoop][], `scoop install python`.
-3. Install the [SourceMod][] compiler.
+3. Download the [SourceMod][] compiler.
 
 ## Ubuntu
 
 1. Install `ninja`.
     - `apt install ninja-build` will get you the distro's version, which may be a few versions behind current.  That should be fine enough in most cases.
     - The [ninja releases][] page has the latest standalone Linux binary, which you can instead put in your path.
-3. Install the [SourceMod][] compiler.  Both 32- and 64-bit versions of `spcomp` are supported.
+3. Download the [SourceMod][] compiler.  Both 32- and 64-bit versions of `spcomp` are supported.
 
 [ninja releases]: https://github.com/ninja-build/ninja/releases
 [Python]: https://www.python.org/
