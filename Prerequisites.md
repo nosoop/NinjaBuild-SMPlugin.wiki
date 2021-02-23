@@ -6,7 +6,7 @@ A few things are needed for developing with this environment:
     - It's small, fast, cross-platform, and isn't tied to any particular set of tools.
 - Python 3.
     - Used to detect our compiler and write out the build script for ninja.
-    - The script may unintentionally use some language features may only be available on newer versions of 3.x; if you find that it doesn't run on your relatively new Python version, please file a bug report.
+    - The script may unintentionally use some language features may only be available on newer versions of 3.x; if you find that it doesn't run on an active Python version (oldest version being 3.6 at the time of writing this), please file a bug report.
 - A clean copy of the [SourceMod][] compiler.
     - Which version you'll need depends on the project, but assume latest stable if not specified.
     - An untouched compiler directory ensures build consistency by not polluting it with custom files &mdash; all non built-in dependencies should be encapsulated in the project repository (either by vendoring or using submodules).
