@@ -10,8 +10,9 @@ A few things are needed for developing with this environment:
 - A clean copy of the [SourceMod][] compiler.
     - Which version you'll need depends on the project, but assume latest stable if not specified.
     - An untouched compiler directory ensures build consistency by not polluting it with custom files &mdash; all non built-in dependencies should be encapsulated in the project repository (either by vendoring or using submodules).
-    - You only need the `addons/sourcemod/scripting/` directory.
+    - You only need the `addons/sourcemod/scripting/` directory from the SourceMod package.
     - The scripting directory doesn't need to be in `%PATH%` / `$PATH`; the script provides `--spcomp-dir`.  This also allows you to quickly switch between compiler / SourceMod versions.
+    - Do not add / commit the compiler and core includes into your project; the clean compiler can be shared between projects and updated independently from your project.
 
 ## Windows (7+?)
 
