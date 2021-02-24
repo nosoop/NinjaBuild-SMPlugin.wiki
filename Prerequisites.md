@@ -9,7 +9,7 @@ A few things are needed for developing with this environment:
     - The script may unintentionally use some language features may only be available on newer versions of 3.x; if you find that it doesn't run on an active Python version (oldest version being 3.6 at the time of writing this), please file a bug report.
 - A clean copy of the [SourceMod][] compiler.
     - Which version you'll need depends on the project, but assume latest stable if not specified.
-    - An untouched compiler directory ensures build consistency by not polluting it with custom files &mdash; all non built-in dependencies should be encapsulated in the project repository (either by vendoring or using submodules).
+    - An untouched compiler directory ensures build consistency by not polluting it with custom files &mdash; all non built-in dependencies should be encapsulated in the project repository (by adding the dependency as a submodule or copying the include files directly).
     - You only need the `addons/sourcemod/scripting/` directory from the SourceMod package.
     - The scripting directory doesn't need to be in `%PATH%` / `$PATH`; the script provides `--spcomp-dir`.  This also allows you to quickly switch between compiler / SourceMod versions.
     - Do not add / commit the compiler and core includes into your project; the clean compiler can be shared between projects and updated independently from your project.
