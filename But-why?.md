@@ -8,6 +8,8 @@ It also provides a fast way to deal with breakages on dependency updates, since 
 
 Using a generic build system also opens up the possibility of integrating with other software, allowing for things like declaring in-memory structures using a configuration-based style which then gets generated into repetitive SourcePawn code.  That is exactly what my [TFDamageInfo](https://github.com/nosoop/SM-TFDamageInfo) project is doing.
 
+Github workflow integration is also provided for free; see the `contrib/` directory.
+
 There's a small learning curve with doing the project setup and a few pain points with the workflow that could use improvement, but overall it's suitable for general use.
 
 [cattr-starterpack]: https://github.com/nosoop/SM-TFCustomAttributeStarterPack
